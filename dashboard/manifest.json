@@ -1,0 +1,1 @@
+{"name":"project-sessions","label":"Projects","icon":"MessageSquare","tab":{"path":"/project-sessions","position":"after:sessions"},"slots":["sidebar","chat:top"],"entry":"dist/index.js","css":"dist/style.css","api":"plugin_api.py"}
